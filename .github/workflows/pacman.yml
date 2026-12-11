@@ -20,6 +20,16 @@ jobs:
           github_user_name: Kayu69
           games: 'pacman'
 
+      - name: Apply purple theme
+        run: |
+          sed -i \
+            -e 's/#0e4429/#3B1764/gI' \
+            -e 's/#006d32/#5B21B6/gI' \
+            -e 's/#26a641/#7C3AED/gI' \
+            -e 's/#39d353/#A78BFA/gI' \
+            -e 's/stroke="#ffffff"/stroke="#A78BFA"/gI' \
+            dist/pacman-contribution-graph-dark.svg
+
       - name: Publish animation
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:

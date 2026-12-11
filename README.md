@@ -71,6 +71,22 @@ Transformando teléfonos antiguos en paneles de control personalizables para PC.
 
 [![AniList](https://img.shields.io/badge/AniList-Kayu69-8B5CF6?style=for-the-badge&logo=anilist&logoColor=white)](https://anilist.co/user/Kayu69/)
 
+### Favorite Characters | Personajes favoritos
+
+<div align="center">
+<img src="./assets/cards/preview.png" width="100%" alt="Shin Haein, Chisa Kotegawa, Rias Gremory, Roxy Migurdia y Kurumi Tokisaki"/>
+</div>
+
+### AniList Stats | Estadísticas de AniList
+
+<div align="center">
+<a href="https://anilist.co/user/Kayu69/">
+  <img src="./assets/anilist.svg" width="620" alt="Estadísticas de anime y manga de Kayu69 en AniList"/>
+</a>
+</div>
+
+[Regenerar tarjetas y estadísticas](./CARDS.md)
+
 <div align="center">
 
 *Free software. Open ideas. Endless possibilities.*

@@ -114,10 +114,23 @@ def write_svg(output, svg):
         path.unlink(missing_ok=True)
 
 
+def render_page(link):
+    action = f'<p><a href="{link}">Abrir canción en Spotify</a></p>' if link else ""
+    return (
+        '<!doctype html>\n<html lang="es"><meta charset="utf-8">'
+        '<meta name="viewport" content="width=device-width, initial-scale=1">'
+        '<title>Actividad de Spotify de Kayu69</title>'
+        '<style>body{margin:24px;background:#100c19;color:#e9d5ff;text-align:center;'
+        'font:16px system-ui}img{max-width:100%;height:auto}a{color:#e9d5ff}</style>'
+        '<main><img src="spotify.svg" width="620" height="188" alt="Actividad musical">'
+        f'{action}</main></html>\n'
+    )
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("output", type=Path)
-    parser.add_argument("--notes", type=Path, required=True)
+    parser.add_argument("--page", type=Path, required=True)
     args = parser.parse_args()
     try:
         tokens = exchange_token(
@@ -127,9 +140,8 @@ def main():
         track, status = select_track(tokens["access_token"])
         svg = render(track, status, cover_data(track) if track else None)
         link = link_for(track)
-        notes = f"[Abrir canción en Spotify]({link})\n" if link else "Sin canciones disponibles.\n"
         write_svg(args.output, svg)
-        args.notes.write_text(notes, encoding="utf-8")
+        args.page.write_text(render_page(link), encoding="utf-8")
     except HTTPError as error:
         error.close()
         print(f"Actualización de Spotify fallida (HTTP {error.code}).", file=sys.stderr)

@@ -90,8 +90,8 @@ Transformando teléfonos antiguos en paneles de control personalizables para PC.
 ### Spotify Activity | Actividad de Spotify
 
 <div align="center">
-<a href="https://github.com/Kayu69/Kayu69/releases/tag/spotify-card">
-  <img src="https://github.com/Kayu69/Kayu69/releases/download/spotify-card/spotify.svg" width="620" alt="Actividad de Spotify de Kayu69. Abre la tarjeta para encontrar el enlace a la canción."/>
+<a href="https://kayu69.github.io/Kayu69/">
+  <img src="https://kayu69.github.io/Kayu69/spotify.svg" width="620" alt="Actividad de Spotify de Kayu69. Abre la tarjeta para encontrar el enlace a la canción."/>
 </a>
 </div>
 

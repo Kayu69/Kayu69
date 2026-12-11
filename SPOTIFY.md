@@ -37,6 +37,7 @@ y las [reglas de redirección](https://developer.spotify.com/personal/documentat
 
 ## Actualización
 
+La fuente de publicación de **Settings → Pages** debe ser **GitHub Actions**.
 Cuando el workflow esté publicado en `main`, abre **Actions → Update Spotify
 Card → Run workflow**, selecciona `main` y revisa el resultado. El cron está
 programado para los minutos 7, 22, 37 y 52 de cada hora UTC. GitHub puede
@@ -46,21 +47,22 @@ El generador consulta primero la reproducción actual. Cuando no hay una
 canción de catálogo sonando, usa la canción compartible más reciente del
 historial. La tarjeta muestra el estado registrado al momento de la consulta.
 Mantiene la portada en su proporción original e incluye atribución y enlace
-a la canción en Spotify. El enlace también aparece en la página de la release
+a la canción en Spotify. El enlace también aparece en la página de actividad
 para que sea accesible desde la imagen del README. Consulta las
 [directrices de marca](https://developer.spotify.com/personal/documentation/design)
 y los [términos de almacenamiento](https://developer.spotify.com/terms).
 
 El README muestra la imagen al terminar la primera actualización. El workflow
-publica una sola tarjeta reemplazable en la release `spotify-card`. Los datos
-musicales quedan fuera del historial Git. La descarga de la portada y la
+publica únicamente la tarjeta y su página de actividad en GitHub Pages.
+El artefacto temporal caduca tras un día y los datos musicales quedan fuera
+del historial Git. La descarga de la portada y la
 validación del SVG deben terminar antes de publicar. Un fallo de Spotify deja
 disponible la última tarjeta publicada.
 
-La tarjeta y la release son públicas. Exponen canción, artista, portada y
+La tarjeta y la página de actividad son públicas. Exponen canción, artista, portada y
 estado de reproducción. Para desconectar la integración, desactiva el workflow,
 revoca el acceso desde las [aplicaciones de tu cuenta de Spotify](https://www.spotify.com/account/apps/),
-borra los tres secretos de Actions y elimina la release `spotify-card`.
+borra los tres secretos de Actions y retira el sitio de GitHub Pages.
 
 ## Pruebas sin credenciales
 

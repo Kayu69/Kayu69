@@ -63,17 +63,18 @@ class SpotifyTest(unittest.TestCase):
         self.assertEqual(root.find(".//svg:a", NS).attrib[HREF], TRACK["external_urls"]["spotify"])
         self.assertEqual(root.find(".//svg:image", NS).attrib[HREF], artwork)
         self.assertIn(TRACK["name"], list(root.itertext()))
+        self.assertIn(f'href="{TRACK["external_urls"]["spotify"]}"', spotify.render_page(spotify.link_for(TRACK)))
 
     def test_api_error_preserves_previous_files(self):
         with tempfile.TemporaryDirectory() as folder:
             output = Path(folder) / "spotify.svg"
-            notes = Path(folder) / "notes.md"
+            page = Path(folder) / "index.html"
             output.write_bytes(b"previous SVG")
-            notes.write_bytes(b"previous notes")
+            page.write_bytes(b"previous page")
             env = dict.fromkeys(("SPOTIFY_CLIENT_ID", "SPOTIFY_CLIENT_SECRET", "SPOTIFY_REFRESH_TOKEN"), "simulated")
             with (
                 patch.dict(os.environ, env),
-                patch("sys.argv", ["generate_spotify.py", str(output), "--notes", str(notes)]),
+                patch("sys.argv", ["generate_spotify.py", str(output), "--page", str(page)]),
                 patch.object(spotify, "exchange_token", return_value={"access_token": "simulated"}),
                 patch.object(spotify, "player", side_effect=HTTPError("", 429, "", {}, None)),
                 patch("sys.stderr", new_callable=io.StringIO) as log,
@@ -82,4 +83,4 @@ class SpotifyTest(unittest.TestCase):
                 self.assertIn("HTTP 429", log.getvalue())
                 self.assertNotIn("simulated", log.getvalue())
             self.assertEqual(output.read_bytes(), b"previous SVG")
-            self.assertEqual(notes.read_bytes(), b"previous notes")
+            self.assertEqual(page.read_bytes(), b"previous page")

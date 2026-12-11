@@ -37,15 +37,17 @@ Transformando teléfonos antiguos en paneles de control personalizables para PC.
 
 **Python · FastAPI · JavaScript**
 
+
 ## 📊 GitHub Stats | Estadísticas
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Kayu69&show_icons=true&theme=midnight-purple&hide_border=true" width="48%"/>
+<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="48%" alt="Languages by repository"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kayu69&layout=compact&theme=midnight-purple&hide_border=true" width="48%"/>
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="48%" alt="Languages by commit"/>
 
 </div>
+
 
 ## 👾 Contribution Activity | Actividad
 

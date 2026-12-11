@@ -1,16 +1,64 @@
-## Hi there 👋
 
-<!--
-**Kayu69/Kayu69** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:B91C46&height=220&section=header&text=KAYU&fontSize=80&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Computer+Systems+Engineering+Student;Open+Source+Enthusiast;Learning+and+Building+Every+Day" />
+
+*Free software. Open ideas. Endless possibilities.*
+
+</div>
+
+---
+
+## 🌙 About me | Sobre mí
+
+🇺🇸 Computer Systems Engineering student interested in software development, automation, artificial intelligence and open-source projects.
+
+🇲🇽 Estudiante de Ingeniería en Sistemas Computacionales, interesado en el desarrollo de software, la automatización, la inteligencia artificial y el código abierto.
+
+## 💻 Technologies | Tecnologías
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,js,html,css,fastapi,git,github,vscode&theme=dark"/>
+
+</div>
+
+## 🚀 Projects | Proyectos
+
+### Venuxel
+
+Transforming old smartphones into customizable PC control panels.
+
+Transformando teléfonos antiguos en paneles de control personalizables para PC.
+
+**Python · FastAPI · JavaScript**
+
+## 📊 GitHub Stats | Estadísticas
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Kayu69&show_icons=true&theme=midnight-purple&hide_border=true" width="48%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kayu69&layout=compact&theme=midnight-purple&hide_border=true" width="48%"/>
+
+</div>
+
+## 🎮 Beyond coding | Más allá del código
+
+- Anime
+- Gaming
+- Music
+- Technology
+- Open Source
+
+[![AniList](https://img.shields.io/badge/AniList-Kayu69-8B5CF6?style=for-the-badge&logo=anilist&logoColor=white)](https://anilist.co/user/Kayu69/)
+
+<div align="center">
+
+*Free software. Open ideas. Endless possibilities.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:B91C46&height=120&section=footer" width="100%"/>
+
+</div>

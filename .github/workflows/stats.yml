@@ -1,0 +1,30 @@
+
+name: Generate GitHub Stats
+
+on:
+  schedule:
+    - cron: '0 7 * * *'
+  workflow_dispatch:
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate profile cards
+        uses: vn7n24fzkq/github-profile-summary-cards@main
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: Kayu69
+          BRANCH_NAME: main
+          UTC_OFFSET: -6
+          THEME: tokyonight
+          NAME: Yael (Kayu)
+          ANIMATION: fade
+          AUTO_PUSH: true

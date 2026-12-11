@@ -47,6 +47,18 @@ Transformando teléfonos antiguos en paneles de control personalizables para PC.
 
 </div>
 
+## 👾 Contribution Activity | Actividad
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kayu69/Kayu69/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kayu69/Kayu69/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Kayu69/Kayu69/output/pacman-contribution-graph-dark.svg">
+</picture>
+
+</div>
+
 ## 🎮 Beyond coding | Más allá del código
 
 - Anime

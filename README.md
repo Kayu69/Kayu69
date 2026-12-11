@@ -87,6 +87,16 @@ Transformando teléfonos antiguos en paneles de control personalizables para PC.
 
 [Regenerar tarjetas y estadísticas](./CARDS.md)
 
+### Spotify Activity | Actividad de Spotify
+
+<div align="center">
+<a href="https://github.com/Kayu69/Kayu69/releases/tag/spotify-card">
+  <img src="https://github.com/Kayu69/Kayu69/releases/download/spotify-card/spotify.svg" width="620" alt="Actividad de Spotify de Kayu69. Abre la tarjeta para encontrar el enlace a la canción."/>
+</a>
+</div>
+
+[Configurar la tarjeta de Spotify](./SPOTIFY.md)
+
 <div align="center">
 
 *Free software. Open ideas. Endless possibilities.*

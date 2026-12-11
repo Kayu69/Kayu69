@@ -1,0 +1,51 @@
+name: Update Spotify Card
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: spotify-card
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  update:
+    if: github.repository == 'Kayu69/Kayu69' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Render Spotify card
+        env:
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+          SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
+        run: python -B generate_spotify.py "$RUNNER_TEMP/spotify.svg" --notes "$RUNNER_TEMP/spotify-notes.md"
+
+      - name: Publish Spotify card
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=spotify-card
+          card="$RUNNER_TEMP/spotify.svg"
+          notes="$RUNNER_TEMP/spotify-notes.md"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" "$card" --clobber
+            gh release edit "$tag" --notes-file "$notes"
+          else
+            gh release create "$tag" "$card" --target "$GITHUB_SHA" \
+              --title 'Actividad de Spotify' --notes-file "$notes" --latest=false
+          fi

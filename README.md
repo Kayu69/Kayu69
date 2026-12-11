@@ -1,7 +1,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:B91C46&height=220&section=header&text=KAYU&fontSize=80&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
+
+<img src="./kayu_banner.png" alt="Yael (Kayu) Banner" width="100%"/>
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Computer+Systems+Engineering+Student;Open+Source+Enthusiast;Learning+and+Building+Every+Day" />
 
